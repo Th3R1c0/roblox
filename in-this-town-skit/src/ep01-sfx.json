@@ -1,0 +1,167 @@
+[
+ {
+  "at": 0,
+  "file": "music.wav",
+  "vol": 0.28
+ },
+ {
+  "at": 3.134,
+  "file": "splash.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 4.968,
+  "file": "clack1.wav",
+  "vol": 0.6
+ },
+ {
+  "at": 5.568,
+  "file": "clack1.wav",
+  "vol": 0.6
+ },
+ {
+  "at": 6.141,
+  "file": "rain_short.wav",
+  "vol": 0.35
+ },
+ {
+  "at": 7.041,
+  "file": "gavel.wav",
+  "vol": 0.7
+ },
+ {
+  "at": 12.578,
+  "file": "ding.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 14.379,
+  "file": "boom.wav",
+  "vol": 0.55
+ },
+ {
+  "at": 17.999,
+  "file": "pop.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 21.666,
+  "file": "ding_idea.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 23.248,
+  "file": "pop.wav",
+  "vol": 0.55
+ },
+ {
+  "at": 29.946,
+  "file": "paper.wav",
+  "vol": 0.6
+ },
+ {
+  "at": 34.193,
+  "file": "sparkle1.wav",
+  "vol": 0.55
+ },
+ {
+  "at": 35.199,
+  "file": "sparkle1.wav",
+  "vol": 0.55
+ },
+ {
+  "at": 36.383,
+  "file": "sparkle1.wav",
+  "vol": 0.55
+ },
+ {
+  "at": 36.979,
+  "file": "knock.wav",
+  "vol": 0.6
+ },
+ {
+  "at": 39.822,
+  "file": "boing.wav",
+  "vol": 0.6
+ },
+ {
+  "at": 45.287,
+  "file": "crow.wav",
+  "vol": 0.55
+ },
+ {
+  "at": 45.94,
+  "file": "ding.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 47.993,
+  "file": "whoosh.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 49.044,
+  "file": "rain_bed.wav",
+  "vol": 0.45
+ },
+ {
+  "at": 49.444,
+  "file": "thunder.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 54.632,
+  "file": "page.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 59.492,
+  "file": "tick.wav",
+  "vol": 0.6
+ },
+ {
+  "at": 63.917,
+  "file": "steps.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 66.509,
+  "file": "gasp.wav",
+  "vol": 0.65
+ },
+ {
+  "at": 71.219,
+  "file": "crowd_gasp.wav",
+  "vol": 0.6
+ },
+ {
+  "at": 74.478,
+  "file": "whoosh2.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 76.879,
+  "file": "zip.wav",
+  "vol": 0.6
+ },
+ {
+  "at": 80.426,
+  "file": "ding.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 83.726,
+  "file": "cheer.wav",
+  "vol": 0.55
+ },
+ {
+  "at": 93.873,
+  "file": "pop.wav",
+  "vol": 0.5
+ },
+ {
+  "at": 96.22,
+  "file": "pop.wav",
+  "vol": 0.5
+ }
+]

@@ -1,0 +1,1113 @@
+[
+ {
+  "at": 0.0,
+  "sound": "whoosh/low",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 0.0,
+  "sound": "city/distant",
+  "lib": "earshot",
+  "gain_db": -12,
+  "len": 4.3
+ },
+ {
+  "at": 0.95,
+  "sound": "whoosh/heavy",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 2.25,
+  "sound": "whoosh/airy",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 3.15,
+  "sound": "whoosh/low",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 3.85,
+  "sound": "sk:swing_01",
+  "lib": "sfx-skill",
+  "gain_db": 0
+ },
+ {
+  "at": 4.22,
+  "sound": "sting/reveal",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 1.58,
+  "sound": "coin/bright",
+  "lib": "earshot",
+  "gain_db": -8
+ },
+ {
+  "at": 4.3,
+  "sound": "city/distant",
+  "lib": "earshot",
+  "gain_db": -8,
+  "len": 2.2
+ },
+ {
+  "at": 4.35,
+  "sound": "pass/car",
+  "lib": "earshot",
+  "gain_db": -4,
+  "len": 2.0
+ },
+ {
+  "at": 4.55,
+  "sound": "step/concrete",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 4.95,
+  "sound": "step/concrete",
+  "lib": "earshot",
+  "gain_db": -7
+ },
+ {
+  "at": 5.3,
+  "sound": "whoosh/plank",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 5.4,
+  "sound": "step/concrete",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 5.8,
+  "sound": "car_horn/honk",
+  "lib": "earshot",
+  "gain_db": -5
+ },
+ {
+  "at": 6.05,
+  "sound": "step/concrete",
+  "lib": "earshot",
+  "gain_db": -7
+ },
+ {
+  "at": 6.42,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 7.14,
+  "sound": "sk:knock_01",
+  "lib": "sfx-skill",
+  "gain_db": -1
+ },
+ {
+  "at": 7.62,
+  "sound": "next/step",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 8.24,
+  "sound": "sk:knock_01",
+  "lib": "sfx-skill",
+  "gain_db": 0
+ },
+ {
+  "at": 8.34,
+  "sound": "next/step",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 8.86,
+  "sound": "sk:rain_01",
+  "lib": "sfx-skill",
+  "gain_db": -2,
+  "len": 4.1
+ },
+ {
+  "at": 8.86,
+  "sound": "rain/window",
+  "lib": "earshot",
+  "gain_db": -8,
+  "len": 4.1
+ },
+ {
+  "at": 9.82,
+  "sound": "gavel/strike",
+  "lib": "earshot",
+  "gain_db": 0
+ },
+ {
+  "at": 9.95,
+  "sound": "gavel/strike",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 11.12,
+  "sound": "thunder/crack",
+  "lib": "earshot",
+  "gain_db": -3,
+  "len": 2.2
+ },
+ {
+  "at": 12.05,
+  "sound": "baby/cry",
+  "lib": "earshot",
+  "gain_db": -7,
+  "pitch": -7,
+  "len": 1.0
+ },
+ {
+  "at": 12.38,
+  "sound": "paper/rip",
+  "lib": "earshot",
+  "gain_db": -5
+ },
+ {
+  "at": 12.97,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 13.1,
+  "sound": "jackhammer/burst",
+  "lib": "earshot",
+  "gain_db": -16,
+  "len": 0.9
+ },
+ {
+  "at": 13.25,
+  "sound": "gem/sparkle",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 14.7,
+  "sound": "gem/sparkle",
+  "lib": "earshot",
+  "gain_db": -5
+ },
+ {
+  "at": 15.5,
+  "sound": "whoosh/airy",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 15.9,
+  "sound": "coin/bright",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 16.46,
+  "sound": "cafe/busy",
+  "lib": "earshot",
+  "gain_db": -10,
+  "len": 2.7
+ },
+ {
+  "at": 16.5,
+  "sound": "crowd/cheer",
+  "lib": "earshot",
+  "gain_db": -5,
+  "len": 2.0
+ },
+ {
+  "at": 17.48,
+  "sound": "boom/heavy",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 18.0,
+  "sound": "whoosh/heavy",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 18.42,
+  "sound": "record/scratch",
+  "lib": "earshot",
+  "gain_db": -1
+ },
+ {
+  "at": 18.6,
+  "sound": "wind/open",
+  "lib": "earshot",
+  "gain_db": -10,
+  "len": 1.6
+ },
+ {
+  "at": 18.8,
+  "sound": "crow/caw",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 19.15,
+  "sound": "gem/sparkle",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 20.1,
+  "sound": "level_up/fanfare",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 20.8,
+  "sound": "pencil/write",
+  "lib": "earshot",
+  "gain_db": -8,
+  "len": 0.5
+ },
+ {
+  "at": 21.3,
+  "sound": "tick/glass",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 21.9,
+  "sound": "pop/mouth",
+  "lib": "earshot",
+  "gain_db": 0
+ },
+ {
+  "at": 22.55,
+  "sound": "braam/brass",
+  "lib": "earshot",
+  "gain_db": -5
+ },
+ {
+  "at": 23.1,
+  "sound": "rise/tension",
+  "lib": "earshot",
+  "gain_db": -9,
+  "len": 1.0
+ },
+ {
+  "at": 24.1,
+  "sound": "boom/wide",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 25.25,
+  "sound": "win/fanfare",
+  "lib": "earshot",
+  "gain_db": -7
+ },
+ {
+  "at": 25.72,
+  "sound": "swell/gong",
+  "lib": "earshot",
+  "gain_db": -8,
+  "len": 2.1
+ },
+ {
+  "at": 26.36,
+  "sound": "thunder/crack",
+  "lib": "earshot",
+  "gain_db": -4,
+  "len": 1.5
+ },
+ {
+  "at": 26.9,
+  "sound": "laugh/person",
+  "lib": "earshot",
+  "gain_db": -6,
+  "pitch": -3
+ },
+ {
+  "at": 27.88,
+  "sound": "whoosh/low",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 27.9,
+  "sound": "cafe/busy",
+  "lib": "earshot",
+  "gain_db": -9,
+  "len": 2.5
+ },
+ {
+  "at": 28.0,
+  "sound": "crowd/cheer",
+  "lib": "earshot",
+  "gain_db": -9,
+  "len": 2.0
+ },
+ {
+  "at": 29.4,
+  "sound": "whoosh/airy",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 29.74,
+  "sound": "gong/hit",
+  "lib": "earshot",
+  "gain_db": -10,
+  "len": 1.6
+ },
+ {
+  "at": 30.42,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 31.06,
+  "sound": "cupboard/shut",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 31.2,
+  "sound": "toy/squeak",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 31.96,
+  "sound": "cafe/busy",
+  "lib": "earshot",
+  "gain_db": -14,
+  "len": 2.9
+ },
+ {
+  "at": 32.05,
+  "sound": "step/lawn",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 32.4,
+  "sound": "step/lawn",
+  "lib": "earshot",
+  "gain_db": -7
+ },
+ {
+  "at": 32.75,
+  "sound": "step/lawn",
+  "lib": "earshot",
+  "gain_db": -7
+ },
+ {
+  "at": 33.72,
+  "sound": "notify/lift",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 35.32,
+  "sound": "success/triad",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 35.98,
+  "sound": "lose/descend",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 36.05,
+  "sound": "step/lawn",
+  "lib": "earshot",
+  "gain_db": -8
+ },
+ {
+  "at": 36.25,
+  "sound": "step/lawn",
+  "lib": "earshot",
+  "gain_db": -8
+ },
+ {
+  "at": 36.5,
+  "sound": "heart/beat",
+  "lib": "earshot",
+  "gain_db": -5,
+  "len": 1.3
+ },
+ {
+  "at": 36.5,
+  "sound": "swell/gong",
+  "lib": "earshot",
+  "gain_db": -9,
+  "len": 1.3
+ },
+ {
+  "at": 37.82,
+  "sound": "rise/tension",
+  "lib": "earshot",
+  "gain_db": -8,
+  "len": 0.6
+ },
+ {
+  "at": 38.34,
+  "sound": "sk:convert_01",
+  "lib": "sfx-skill",
+  "gain_db": 0
+ },
+ {
+  "at": 38.34,
+  "sound": "power_up/rise",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 38.34,
+  "sound": "punch/body",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 39.34,
+  "sound": "sk:convert_01",
+  "lib": "sfx-skill",
+  "gain_db": 0,
+  "pitch": 3
+ },
+ {
+  "at": 39.34,
+  "sound": "power_up/rise",
+  "lib": "earshot",
+  "gain_db": -4,
+  "pitch": 3
+ },
+ {
+  "at": 39.34,
+  "sound": "punch/body",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 40.36,
+  "sound": "sk:convert_01",
+  "lib": "sfx-skill",
+  "gain_db": 0,
+  "pitch": 6
+ },
+ {
+  "at": 40.36,
+  "sound": "level_up/fanfare",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 40.36,
+  "sound": "punch/body",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 41.3,
+  "sound": "laugh/person",
+  "lib": "earshot",
+  "gain_db": -5,
+  "pitch": -4
+ },
+ {
+  "at": 42.16,
+  "sound": "boom/wide",
+  "lib": "earshot",
+  "gain_db": -1
+ },
+ {
+  "at": 42.16,
+  "sound": "braam/brass",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 42.35,
+  "sound": "gasp/breath",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 42.88,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 43.05,
+  "sound": "splash/plunge",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 43.65,
+  "sound": "splash/plunge",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 44.25,
+  "sound": "splash/plunge",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 44.56,
+  "sound": "sk:knock_01",
+  "lib": "sfx-skill",
+  "gain_db": 0
+ },
+ {
+  "at": 44.66,
+  "sound": "sk:knock_01",
+  "lib": "sfx-skill",
+  "gain_db": -2,
+  "pitch": 4
+ },
+ {
+  "at": 44.8,
+  "sound": "toy/squeak",
+  "lib": "earshot",
+  "gain_db": -5
+ },
+ {
+  "at": 45.12,
+  "sound": "whoosh/low",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 45.55,
+  "sound": "jump/spring",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 46.5,
+  "sound": "dumbbell/place",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 46.62,
+  "sound": "jump/spring",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 47.08,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 47.82,
+  "sound": "gavel/strike",
+  "lib": "earshot",
+  "gain_db": 0
+ },
+ {
+  "at": 48.02,
+  "sound": "gavel/strike",
+  "lib": "earshot",
+  "gain_db": 0
+ },
+ {
+  "at": 48.1,
+  "sound": "crowd/boo",
+  "lib": "earshot",
+  "gain_db": -10,
+  "len": 1.2
+ },
+ {
+  "at": 48.4,
+  "sound": "laugh/person",
+  "lib": "earshot",
+  "gain_db": -5
+ },
+ {
+  "at": 49.0,
+  "sound": "step/floorboard",
+  "lib": "earshot",
+  "gain_db": -5
+ },
+ {
+  "at": 49.15,
+  "sound": "step/floorboard",
+  "lib": "earshot",
+  "gain_db": -5
+ },
+ {
+  "at": 49.35,
+  "sound": "jump/soft",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 49.75,
+  "sound": "jump/soft",
+  "lib": "earshot",
+  "gain_db": -2,
+  "pitch": 2
+ },
+ {
+  "at": 50.15,
+  "sound": "jump/soft",
+  "lib": "earshot",
+  "gain_db": -2,
+  "pitch": 4
+ },
+ {
+  "at": 50.36,
+  "sound": "win/fanfare",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 50.75,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 51.75,
+  "sound": "party_popper/pop",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 52.18,
+  "sound": "sk:respawn_01",
+  "lib": "sfx-skill",
+  "gain_db": 0
+ },
+ {
+  "at": 52.18,
+  "sound": "gem/sparkle",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 52.77,
+  "sound": "whoosh/low",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 53.55,
+  "sound": "rumble/quake",
+  "lib": "earshot",
+  "gain_db": -6,
+  "len": 1.0
+ },
+ {
+  "at": 53.6,
+  "sound": "power_up/rise",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 54.0,
+  "sound": "boom/heavy",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 54.47,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 55.58,
+  "sound": "elevator/ding",
+  "lib": "earshot",
+  "gain_db": -5
+ },
+ {
+  "at": 54.53,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -6,
+  "pitch": 0
+ },
+ {
+  "at": 54.66,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -6,
+  "pitch": 1
+ },
+ {
+  "at": 54.79,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -6,
+  "pitch": 2
+ },
+ {
+  "at": 54.92,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -6,
+  "pitch": 3
+ },
+ {
+  "at": 55.05,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -6,
+  "pitch": 0
+ },
+ {
+  "at": 55.18,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -6,
+  "pitch": 1
+ },
+ {
+  "at": 55.31,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -6,
+  "pitch": 2
+ },
+ {
+  "at": 55.44,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -6,
+  "pitch": 3
+ },
+ {
+  "at": 55.57,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -6,
+  "pitch": 0
+ },
+ {
+  "at": 55.7,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -6,
+  "pitch": 1
+ },
+ {
+  "at": 56.02,
+  "sound": "whoosh/airy",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 56.1,
+  "sound": "stopwatch/tick",
+  "lib": "earshot",
+  "gain_db": -8,
+  "len": 1.3
+ },
+ {
+  "at": 56.3,
+  "sound": "jump/soft",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 56.75,
+  "sound": "jump/soft",
+  "lib": "earshot",
+  "gain_db": -3,
+  "pitch": 2
+ },
+ {
+  "at": 57.04,
+  "sound": "whoosh/heavy",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 57.2,
+  "sound": "jump/soft",
+  "lib": "earshot",
+  "gain_db": -3,
+  "pitch": 4
+ },
+ {
+  "at": 57.47,
+  "sound": "city/distant",
+  "lib": "earshot",
+  "gain_db": -9,
+  "len": 3.0
+ },
+ {
+  "at": 57.6,
+  "sound": "pass/car",
+  "lib": "earshot",
+  "gain_db": -6,
+  "len": 1.8
+ },
+ {
+  "at": 59.2,
+  "sound": "error/double",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 59.84,
+  "sound": "error/fall",
+  "lib": "earshot",
+  "gain_db": -1
+ },
+ {
+  "at": 60.0,
+  "sound": "crowd/boo",
+  "lib": "earshot",
+  "gain_db": -11,
+  "len": 0.9
+ },
+ {
+  "at": 60.24,
+  "sound": "coin/bright",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 60.45,
+  "sound": "crowd/cheer",
+  "lib": "earshot",
+  "gain_db": -6,
+  "len": 2.7
+ },
+ {
+  "at": 61.12,
+  "sound": "coin/bright",
+  "lib": "earshot",
+  "gain_db": -2,
+  "pitch": 4
+ },
+ {
+  "at": 62.42,
+  "sound": "boom/wide",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 62.42,
+  "sound": "party_popper/pop",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 62.5,
+  "sound": "applause/audience",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 63.18,
+  "sound": "wind/open",
+  "lib": "earshot",
+  "gain_db": -10,
+  "len": 1.5
+ },
+ {
+  "at": 64.62,
+  "sound": "whoosh/low",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 65.0,
+  "sound": "power_up/rise",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 65.7,
+  "sound": "whoosh/airy",
+  "lib": "earshot",
+  "gain_db": -2
+ },
+ {
+  "at": 65.76,
+  "sound": "coin/bright",
+  "lib": "earshot",
+  "gain_db": -4,
+  "pitch": 2
+ },
+ {
+  "at": 66.4,
+  "sound": "rise/tension",
+  "lib": "earshot",
+  "gain_db": -7,
+  "len": 0.85
+ },
+ {
+  "at": 67.22,
+  "sound": "braam/brass",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 67.72,
+  "sound": "whoosh/heavy",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 68.3,
+  "sound": "boom/heavy",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 69.15,
+  "sound": "cupboard/shut",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 69.67,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 70.46,
+  "sound": "knuckles/crack",
+  "lib": "earshot",
+  "gain_db": 0
+ },
+ {
+  "at": 70.46,
+  "sound": "floor/creak",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 70.5,
+  "sound": "sk:thud_01",
+  "lib": "sfx-skill",
+  "gain_db": -2
+ },
+ {
+  "at": 71.15,
+  "sound": "gasp/breath",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 71.3,
+  "sound": "swell/air",
+  "lib": "earshot",
+  "gain_db": -8
+ },
+ {
+  "at": 72.28,
+  "sound": "sting/reveal",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 72.72,
+  "sound": "crowd/cheer",
+  "lib": "earshot",
+  "gain_db": -5,
+  "len": 3.0
+ },
+ {
+  "at": 73.52,
+  "sound": "party_popper/pop",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 74.32,
+  "sound": "applause/audience",
+  "lib": "earshot",
+  "gain_db": -8
+ },
+ {
+  "at": 75.84,
+  "sound": "win/fanfare",
+  "lib": "earshot",
+  "gain_db": -5
+ },
+ {
+  "at": 76.37,
+  "sound": "whoosh/low",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 77.18,
+  "sound": "braam/brass",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 78.47,
+  "sound": "notify/pair",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 80.16,
+  "sound": "success/triad",
+  "lib": "earshot",
+  "gain_db": -3
+ },
+ {
+  "at": 81.1,
+  "sound": "sting/soft",
+  "lib": "earshot",
+  "gain_db": -4
+ },
+ {
+  "at": 21.7,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -9
+ },
+ {
+  "at": 22.2,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -9
+ },
+ {
+  "at": 34.92,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -9
+ },
+ {
+  "at": 40.88,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -9
+ },
+ {
+  "at": 68.7,
+  "sound": "swish/fast",
+  "lib": "earshot",
+  "gain_db": -9
+ }
+]

@@ -1,0 +1,29 @@
+# dependencies and environments
+node_modules/
+**/.venv/
+voice/models/
+# renders, frames, audio, video (videos go on GitHub Releases, not in git)
+out/
+public/
+**/frames/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.rbxl
+*.rbxlx
+sfx/_src/
+sfx/_unused_own_synth/
+sfx/v3_earshot/
+sfx/v3_skill/render*/
+# research: third-party reference videos, transcripts, frames and analysis of other creators' work stay local
+research/*
+!research/scripts/
+# cloned third-party repos and secrets
+research/refs/
+.env
+.env.*
+*.pem
+.DS_Store

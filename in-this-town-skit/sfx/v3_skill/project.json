@@ -1,0 +1,14 @@
+{
+  "schema": "sound-effects/1",
+  "title": "UoA Roblox Club ep1 v3",
+  "notes": "Comedy short: bright, punchy, cartoon-leaning. Designed with sfx-skill (synthesis only).",
+  "variants": 1,
+  "sounds": [
+    {"id": "convert", "category": "magic", "recipe": "magic.cast", "params": {"base_hz": 392, "length": 1.1}, "notes": "a body part turns Roblox-coloured"},
+    {"id": "respawn", "category": "magic", "recipe": "magic.heal", "params": {}, "notes": "a cake respawns"},
+    {"id": "rain", "category": "ambience", "recipe": "ambience.rain_heavy", "params": {}, "notes": "rain on the Quad"},
+    {"id": "swing", "category": "impact", "recipe": "impact.swing", "params": {"length": 0.45}, "notes": "camera whip"},
+    {"id": "thud", "category": "impact", "recipe": "impact.thud", "params": {"hardness": 0.6}, "notes": "knees lock"},
+    {"id": "knock", "category": "impact", "recipe": "impact.wood_knock", "params": {"hardness": 0.9}, "notes": "chess piece on the board"}
+  ]
+}
