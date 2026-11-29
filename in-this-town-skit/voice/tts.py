@@ -35,6 +35,10 @@ def synth(lines, voice, speed, gap):
     k.sess.run = run
     chunks, sr, spans, t = [], 24000, [], 0.0
     for line in lines:
+        extra = 0.0
+        while line.endswith("|"):
+            extra += 0.25
+            line = line[:-1].rstrip()
         said = line
         for a, b in SAY.items():
             said = said.replace(a, b)
@@ -44,8 +48,8 @@ def synth(lines, voice, speed, gap):
         if len(idx):
             samples = samples[max(0, idx[0] - 240): idx[-1] + 2400]
         spans.append({"text": line, "start": t, "end": t + len(samples) / sr})
-        chunks += [samples, np.zeros(int(gap * sr), dtype=samples.dtype)]
-        t += len(samples) / sr + gap
+        chunks += [samples, np.zeros(int((gap + extra) * sr), dtype=samples.dtype)]
+        t += len(samples) / sr + gap + extra
     return np.concatenate(chunks), sr, spans
 
 
@@ -121,7 +125,7 @@ def main():
         s["start"] = round(s["start"] / scale, 3)
         s["end"] = round(s["end"] / scale, 3)
     heard = words_from_whisper(out / "voice.wav")
-    script_words = " ".join(lines).split()
+    script_words = " ".join(l.rstrip("| ") for l in lines).split()
     words = align(script_words, heard)
     (out / "words.json").write_text(json.dumps(words, indent=1))
     (out / "lines.json").write_text(json.dumps(spans, indent=1))

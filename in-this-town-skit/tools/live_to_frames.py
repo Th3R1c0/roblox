@@ -49,7 +49,7 @@ def main():
         first, last = marks(f)
         n = last - first
         d = tmp / f"s{i}"; d.mkdir()
-        subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-q:v", "1", "-fps_mode", "passthrough", str(d / "%05d.jpg")], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-vf", "setpts=N/(15*TB)", "-q:v", "1", "-fps_mode", "passthrough", str(d / "%05d.jpg")], check=True)
         nfiles = len(list(d.glob("*.jpg")))
         last = min(last, nfiles); n = last - first
         info[i] = {"first": first, "last": last, "moving_frames": n, "story_s": t1 - t0, "effective_fps": round(n / (t1 - t0), 1)}

@@ -1,0 +1,262 @@
+[
+ {
+  "at": 0.0,
+  "sound": "whoosh/low",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 0.0,
+  "sound": "wind/open",
+  "lib": "earshot",
+  "gain_db": -16,
+  "len": 3.8
+ },
+ {
+  "at": 1.7,
+  "sound": "gong/hit",
+  "lib": "earshot",
+  "gain_db": -18,
+  "len": 2.0
+ },
+ {
+  "at": 2.6,
+  "sound": "whoosh/airy",
+  "lib": "earshot",
+  "gain_db": -8
+ },
+ {
+  "at": 3.5,
+  "sound": "cafe/busy",
+  "lib": "earshot",
+  "gain_db": -16,
+  "len": 2.6
+ },
+ {
+  "at": 4.04,
+  "sound": "splash/plunge",
+  "lib": "earshot",
+  "gain_db": -12
+ },
+ {
+  "at": 4.28,
+  "sound": "sk:knock_01",
+  "lib": "sfx-skill",
+  "gain_db": -9
+ },
+ {
+  "at": 4.92,
+  "sound": "gavel/strike",
+  "lib": "earshot",
+  "gain_db": -9
+ },
+ {
+  "at": 5.34,
+  "sound": "gem/sparkle",
+  "lib": "earshot",
+  "gain_db": -10
+ },
+ {
+  "at": 6.05,
+  "sound": "cafe/busy",
+  "lib": "earshot",
+  "gain_db": -18,
+  "len": 3.0
+ },
+ {
+  "at": 6.3,
+  "sound": "step/lawn",
+  "lib": "earshot",
+  "gain_db": -12
+ },
+ {
+  "at": 6.75,
+  "sound": "step/lawn",
+  "lib": "earshot",
+  "gain_db": -12
+ },
+ {
+  "at": 7.2,
+  "sound": "step/lawn",
+  "lib": "earshot",
+  "gain_db": -12
+ },
+ {
+  "at": 9.62,
+  "sound": "cupboard/shut",
+  "lib": "earshot",
+  "gain_db": -6
+ },
+ {
+  "at": 10.5,
+  "sound": "success/triad",
+  "lib": "earshot",
+  "gain_db": -8
+ },
+ {
+  "at": 11.38,
+  "sound": "gem/sparkle",
+  "lib": "earshot",
+  "gain_db": -8
+ },
+ {
+  "at": 12.4,
+  "sound": "swell/cymbal",
+  "lib": "earshot",
+  "gain_db": -14,
+  "len": 3.0
+ },
+ {
+  "at": 13.46,
+  "sound": "win/fanfare",
+  "lib": "earshot",
+  "gain_db": -12
+ },
+ {
+  "at": 17.06,
+  "sound": "level_up/fanfare",
+  "lib": "earshot",
+  "gain_db": -8
+ },
+ {
+  "at": 17.4,
+  "sound": "laugh/crowd",
+  "lib": "earshot",
+  "gain_db": -12,
+  "len": 3.5
+ },
+ {
+  "at": 20.14,
+  "sound": "applause/audience",
+  "lib": "earshot",
+  "gain_db": -16,
+  "len": 2.0
+ },
+ {
+  "at": 22.2,
+  "sound": "level_up/fanfare",
+  "lib": "earshot",
+  "gain_db": -8
+ },
+ {
+  "at": 22.4,
+  "sound": "crowd/cheer",
+  "lib": "earshot",
+  "gain_db": -14,
+  "len": 3.5
+ },
+ {
+  "at": 26.1,
+  "sound": "wind/open",
+  "lib": "earshot",
+  "gain_db": -16,
+  "len": 2.2
+ },
+ {
+  "at": 28.4,
+  "sound": "rain/leaves",
+  "lib": "earshot",
+  "gain_db": -20,
+  "len": 1.35
+ },
+ {
+  "at": 28.64,
+  "sound": "crow/caw",
+  "lib": "earshot",
+  "gain_db": -14
+ },
+ {
+  "at": 29.86,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -10
+ },
+ {
+  "at": 30.1,
+  "sound": "pickup/blip",
+  "lib": "earshot",
+  "gain_db": -11,
+  "pitch": 3
+ },
+ {
+  "at": 30.35,
+  "sound": "gem/sparkle",
+  "lib": "earshot",
+  "gain_db": -10
+ },
+ {
+  "at": 31.0,
+  "sound": "level_up/fanfare",
+  "lib": "earshot",
+  "gain_db": -8
+ },
+ {
+  "at": 31.2,
+  "sound": "crowd/cheer",
+  "lib": "earshot",
+  "gain_db": -16,
+  "len": 2.0
+ },
+ {
+  "at": 33.8,
+  "sound": "swell/air",
+  "lib": "earshot",
+  "gain_db": -14
+ },
+ {
+  "at": 35.1,
+  "sound": "coin/bright",
+  "lib": "earshot",
+  "gain_db": -10
+ },
+ {
+  "at": 36.3,
+  "sound": "pencil/write",
+  "lib": "earshot",
+  "gain_db": -12,
+  "len": 1.0
+ },
+ {
+  "at": 38.54,
+  "sound": "cupboard/shut",
+  "lib": "earshot",
+  "gain_db": -10
+ },
+ {
+  "at": 39.1,
+  "sound": "step/lawn",
+  "lib": "earshot",
+  "gain_db": -14
+ },
+ {
+  "at": 39.4,
+  "sound": "step/lawn",
+  "lib": "earshot",
+  "gain_db": -14
+ },
+ {
+  "at": 40.12,
+  "sound": "crowd/cheer",
+  "lib": "earshot",
+  "gain_db": -9,
+  "len": 2.4
+ },
+ {
+  "at": 40.2,
+  "sound": "party_popper/pop",
+  "lib": "earshot",
+  "gain_db": -10
+ },
+ {
+  "at": 42.3,
+  "sound": "win/fanfare",
+  "lib": "earshot",
+  "gain_db": -10
+ },
+ {
+  "at": 43.6,
+  "sound": "sting/soft",
+  "lib": "earshot",
+  "gain_db": -10
+ }
+]

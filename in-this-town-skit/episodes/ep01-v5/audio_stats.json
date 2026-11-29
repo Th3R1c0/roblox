@@ -1,0 +1,12 @@
+{
+ "cues": 41,
+ "earshot_ids": 26,
+ "sfx_skill_designs": 1,
+ "earshot_new_renders_s": {
+  "swell/cymbal": 3.29
+ },
+ "mix_lufs": -14.2,
+ "voice_lufs": -16.3,
+ "music_lufs": -19.5,
+ "time_s": 7.0
+}
