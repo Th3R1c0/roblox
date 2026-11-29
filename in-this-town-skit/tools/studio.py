@@ -69,7 +69,8 @@ class Studio:
         raise StudioError(f"several Studio windows and none named like {hint!r}: {studios}")
 
     # --- tools ---
-    def luau(self, code, dm="Edit"):
+    def luau(self, code, dm=None):
+        dm = dm or os.environ.get("STUDIO_DM", "Edit")
         out = self.call("execute_luau", code=code, datamodel_type=dm, studio_id=self.studio_id)
         return "".join(c.get("text", "") for c in out if c.get("type") == "text")
 

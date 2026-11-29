@@ -1,0 +1,14 @@
+{
+ "cues": 76,
+ "earshot_ids": 38,
+ "sfx_skill_designs": 2,
+ "earshot_new_renders_s": {
+  "laugh/crowd": 3.07,
+  "lighter/flick": 1.54,
+  "rain/leaves": 2.39
+ },
+ "mix_lufs": -14.2,
+ "voice_lufs": -16.3,
+ "music_lufs": -18.8,
+ "time_s": 10.5
+}
